@@ -114,6 +114,22 @@ const experience = [
 
 const projects: Project[] = [
   {
+    id: "goodword",
+    title: "Goodword",
+    subtitle: "AI-powered reviews",
+    summary:
+      "A multilingual review-writing assistant that helps local businesses turn customer feedback into polished, customer-approved reviews.",
+    tags: ["Generative AI", "Voice Input", "Multilingual", "QR"],
+    details: [
+      "Lets customers share feedback by voice or text, then turns it into a natural, ready-to-post review.",
+      "Generates customer-editable drafts in English, Hindi, and Hinglish, with short, balanced, and detailed options.",
+      "Uses QR-based business pages and direct links to help customers post reviews to Google, Just Dial, and other platforms.",
+      "Provides businesses with visibility into scans, drafts, copies, ratings, and service-level feedback.",
+    ],
+    linkLabel: "Visit Goodword",
+    linkHref: "https://goodword-5hwf.vercel.app/",
+  },
+  {
     id: "udemy-case-study",
     title: "Udemy Case Study",
     subtitle: "Product Management",
@@ -739,7 +755,7 @@ export default function Portfolio() {
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
                 <a
-                  href="https://drive.google.com/file/d/1mGgYf0p9dw6K3bpMkxbyP48bgkjwqqcd/view?usp=sharing"
+                  href="/siddharth-rangnani-resume.pdf"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex min-h-12 items-center gap-2 border border-primary bg-primary px-5 text-sm font-bold text-primary-foreground transition-transform hover:-translate-y-0.5"
